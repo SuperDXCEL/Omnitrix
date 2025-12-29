@@ -1,0 +1,24 @@
+rotating_dots:
+omnitrix_outline_1:
+
+I was trying to draw a cube, when I tried to connect the dots I made a mistake and I made this
+
+omnitrix_outline_2:
+
+Next step was to join the outline
+
+omnitrix_outline_3:
+
+Fill the outside outlines, add gray part, and contouring
+
+omnitrix_outline_3:
+
+Draw the circles with color over
+
+omnitrix_outline_4:
+
+Connect the circles with a red cyllinder
+
+omnitrix_outline_5:
+
+Connect the circles with a green cyllinder
